@@ -1,0 +1,43 @@
+# Personal location data & generated route JSON files (NEVER commit)
+*.json
+!package.json
+Timeline*.json
+trips_data*.json
+
+# Rendered videos, audio & HTML exports
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.html
+
+# Preview frames & local images
+preview/
+preview_v1/
+preview_v2/
+_verify_tmp/
+*.png
+*.jpg
+*.jpeg
+
+# Downloaded satellite tiles, GeoNames gazetteer & fonts
+_work/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
